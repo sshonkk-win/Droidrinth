@@ -133,9 +133,3 @@ fun ModrinthNavHost(repository: ModrinthRepository) {
         }
     }
 }
-ate(Destination.ProjectDetail.createRoute(id)) }
-                )
-            }
-        }
-    }
-}
