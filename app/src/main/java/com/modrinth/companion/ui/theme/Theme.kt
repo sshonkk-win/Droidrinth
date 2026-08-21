@@ -12,7 +12,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
-import androidx.compose.annotation.OptIn
+import kotlin.OptIn
 
 private val LightColors = lightColorScheme(
     primary = md_light_primary,
