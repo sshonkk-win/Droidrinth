@@ -10,7 +10,6 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
-@OptIn(ExperimentalMaterial3Api::class)
 
 private val LightColors = lightColorScheme(
     primary = md_light_primary,
@@ -69,6 +68,7 @@ private val DarkColors = darkColorScheme(
  * motion scheme (springier, more playful transitions) everywhere, and our
  * Modrinth-green fallback palette on older devices.
  */
+ @OptIn(ExperimentalMaterial3ExpressiveApi::class, ExperimentalMaterial3Api::class)
 @Composable
 fun ModrinthTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
