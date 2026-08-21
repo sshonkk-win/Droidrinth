@@ -10,6 +10,7 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
+@OptIn(ExperimentalMaterial3Api::class)
 
 private val LightColors = lightColorScheme(
     primary = md_light_primary,
