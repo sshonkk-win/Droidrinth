@@ -1,6 +1,5 @@
 package com.modrinth.companion.ui.navigation
 
-import androidx.compose.foundation.layout.calculateBottomPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.FolderSpecial
@@ -77,7 +76,7 @@ fun ModrinthNavHost(repository: ModrinthRepository) {
         NavHost(
             navController = navController,
             startDestination = Destination.Search.route,
-            modifier = Modifier.padding(bottom = padding.calculateBottomPadding())
+            modifier = Modifier.padding(padding)
         ) {
             composable(Destination.Search.route) {
                 val vm: SearchViewModel = viewModel(factory = ViewModelFactory(repository))
@@ -129,6 +128,12 @@ fun ModrinthNavHost(repository: ModrinthRepository) {
                     viewModel = vm,
                     onBack = { navController.popBackStack() },
                     onProjectClick = { id -> navController.navigate(Destination.ProjectDetail.createRoute(id)) }
+                )
+            }
+        }
+    }
+}
+ate(Destination.ProjectDetail.createRoute(id)) }
                 )
             }
         }
