@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#006D40</color>
+    <string name="app_name">Modrinth Companion</string>
+    <style name="Theme.ModrinthCompanion" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
